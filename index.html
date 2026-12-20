@@ -1,3 +1,21 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Ultra Pitch 26</title>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#03080a}iframe{position:fixed;inset:0;width:100%;height:100%;border:0}</style>
+</head>
+<body>
+<iframe id="f" allow="autoplay; fullscreen"></iframe>
+<script>
+fetch('index.html.txt',{cache:'no-store'})
+.then(r=>r.text())
+.then(h=>{document.getElementById('f').srcdoc=h;})
+.catch(e=>{document.body.innerHTML='<p style="color:#fff;font-family:sans-serif;padding:20px">Load error: '+e.message+'</p>';});
+</script>
+</body>
+</html>
 <<!DOCTYPE html>
 <html lang="en">
 <head>
